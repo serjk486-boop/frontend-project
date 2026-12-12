@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Настройки</title>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="profile">
+            <a class="profile__btn-back">← Вернуться на главную</a>
+            <div class="profile__inner">
+                <div class="profile__subtitle">Профиль</div>
+                <div class="profile__title">Настройки аккаунта</div>
+                <div class="profile__text">Управляйте контактными данными.</div>
+                <form action="#" class="profile__form">
+                    <div class="profile__form-enter">
+                        <label for="phone-number" class="profile__label">Изменить номер телефона</label>
+                        <input type="text" class="profile__input" id="phone-number" input-data-js
+                            placeholder="+7 (999) 123-45-67">
+                    </div>
+                    <div class="profile__form-enter">
+                        <label for="region" class="profile__label">Регион</label>
+                        <input type="text" class="profile__input" id="region" placeholder="Введите код вашего региона"
+                            input-data-js>
+                    </div>
+
+                    <button type="submit" class="profile__btn">
+                        Сохранить изменения
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4.16669 10H15.8334" stroke="#E2E6E9" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M10 4.16669L15.8333 10L10 15.8334" stroke="#E2E6E9" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script src="profile.js"></script>
+</body>
+
+</html>
