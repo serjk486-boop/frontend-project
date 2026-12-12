@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Регистрация</title>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="reg">
+            <div class="reg__inner">
+                <div class="reg__title">Регистрация</div>
+                <div class="reg_text">Создайте аккаунт для управления коммунальными услугами</div>
+                <form action="#" class="reg__form">
+                    <div class="reg__form-enter">
+                        <label for="name" class="reg__label">Имя</label>
+                        <input type="text" class="reg__input" id="name" placeholder="Иван" required minlength="2"
+                            input-data-js>
+                    </div>
+                    <div class="reg__form-enter">
+                        <label for="email" class="reg__label">Email</label>
+                        <input type="email" class="reg__input" id="email" placeholder="email@example.com" required
+                            minlength="5" input-data-js>
+                    </div>
+                    <div class="reg__form-enter">
+                        <label for="reg-password" class="reg__label">Пароль</label>
+                        <input type="password" class="reg__input" name="password" id="reg-password"
+                            placeholder="••••••••" required minlength="6" autocomplete="new-password"
+                            pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                            title="Пароль должен быть от 6 символов и содержать минимум одну цифру, одну строчную и одну заглавную букву."
+                            input-data-js>
+                        
+                    </div>
+                    <div class="reg__form-enter">
+                        <label for="confirm-password" class="reg__label">Подтвердите пароль</label>
+                        <input type="password" class="reg__input" id="confirm-password" placeholder="••••••••" required
+                            minlength="6" autocomplete="new-password" input-data-js>
+                    </div>
+
+                    <div class="reg__form-enter">
+                        <label for="region_code" class="reg__label">Код региона</label>
+                        <input type="text" pattern="([1-9]|[1-7][0-9]|8[0-9])"  title="Пожалуйста, вводите только цифры от 1 до 89" class="reg__input" id="region_code" placeholder="77" required
+                            input-data-js>
+                    </div>
+                    <button type="submit" class="reg__btn">
+                        Создать аккаунт
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4.16669 10H15.8334" stroke="#E2E6E9" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M10 4.16669L15.8333 10L10 15.8334" stroke="#E2E6E9" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </form>
+                <div class="reg__auth">
+                    <div class="reg__auth-txt">
+                        <div class="reg__auth-question">Уже есть аккаунт?</div>
+                        <a href="#" class="reg__auth-link">Войдите</a>
+                    </div>
+                </div>
+                <a href="#" class="reg__back-link">
+                    <div class="reg__back">← Вернуться на главную</div>
+                </a>
+            </div>
+        </div>
+    </div>
+    <script src="registration.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Личный кабинет</title>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="acc">
+            <a class="acc__btn-back">← Вернуться на главную</a>
+            <div class="acc__inner">
+                <div class="acc__text">Ваш дом</div>
+                <div class="acc__title">Личный кабинет</div>
+                <div class="acc__data-inner">
+                    <div class="acc__personal-data-1">
+                        <div class="acc__data-svg">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#0da2e7" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-gauge h-5 w-5" aria-hidden="true"
+                                data-fusion-element-id="fusion-1790683851476-3rcciu9ot">
+                                <path d="m12 14 4-4" data-fusion-element-id="fusion-1790683851476-1rzakx7s7"></path>
+                                <path d="M3.34 19a10 10 0 1 1 17.32 0"
+                                    data-fusion-element-id="fusion-1790683851476-do1pztvum"></path>
+                            </svg>
+                        </div>
+                        <div class="acc__data-txt">
+                            <div class="acc__data-owner">Данные владельца</div>
+                            <div class="acc__data-profile">Лицевой профиль</div>
+                        </div>
+                    </div>
+                    <div class="acc__personal-data-2">
+                        <div class="acc__owner">
+                            <div class="acc__owner-text">Владелец</div>
+                            <div class="acc__owner-name"></div>
+                        </div>
+                        <div class="acc__city">
+                            <div class="acc__city-text">Регион</div>
+                            <div class="acc__city-name"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="acc__input-inner">
+                    <div class="acc__input-block">
+                        <div class="acc__input-svg">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M5.83333 13.5833C7.66667 13.5833 9.16667 12.0583 9.16667 10.2083C9.16667 9.24163 8.69167 8.32496 7.74167 7.54996C6.79167 6.77496 6.075 5.62496 5.83333 4.41663C5.59167 5.62496 4.88333 6.78329 3.925 7.54996C2.96667 8.31663 2.5 9.24996 2.5 10.2083C2.5 12.0583 4 13.5833 5.83333 13.5833Z"
+                                    stroke="#0da2e7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path
+                                    d="M10.4666 5.50006C11.0398 4.58433 11.446 3.57426 11.6666 2.51672C12.0833 4.60006 13.3333 6.60006 15 7.93339C16.6666 9.26672 17.5 10.8501 17.5 12.5167C17.5047 13.6686 17.1673 14.796 16.5306 15.756C15.8939 16.7159 14.9865 17.4652 13.9234 17.9088C12.8603 18.3524 11.6895 18.4704 10.5593 18.2478C9.42906 18.0252 8.3904 17.472 7.57495 16.6584"
+                                    stroke="#0da2e7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="acc__input-text">
+                            <div class="acc__input-title">Ввод показаний счетчиков</div>
+                            <p class="acc__input-par">Укажите показания приборов.</p>
+                        </div>
+                    </div>
+                    <form action="#" class="acc__form">
+                        <div class="acc__form-enter">
+                            <label for="cold-water" class="acc__label">Холодная вода м³</label>
+                            <input type="number" class="acc__input" id="cold-water"  placeholder="Введите показания"
+                                required input-data-js min="0" title="Введите положительное число">
+                        </div>
+                        <div class="acc__form-enter">
+                            <label for="hot-water" class="acc__label">Горячая вода м³</label>
+                            <input type="number" class="acc__input" id="hot-water" placeholder="Введите показания"
+                                required input-data-js min="0" title="Введите положительное число">
+                        </div>
+                        <div class="acc__form-enter">
+                            <label for="energy" class="acc__label">Электроэнергия кВт·ч</label>
+                            <input type="number" class="acc__input" id="energy" placeholder="Введите показания"
+                                required input-data-js min="0" title="Введите положительное число">
+                        </div>
+                        <button type="submit" class="acc__btn">
+                            Передать данные
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4.16669 10H15.8334" stroke="#E2E6E9" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M10 4.16669L15.8333 10L10 15.8334" stroke="#E2E6E9" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
