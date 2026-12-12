@@ -1,0 +1,48 @@
+html,
+body {
+    font-family: 'Open Sans', 'Segoe UI', 'Segoe UI Emoji', sans-serif;
+    color: #1e1b1b;
+    font-size: 14px;
+    color: #1e1b1b;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: -0.5px;
+
+}
+
+.wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.button {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    min-width: 279px;
+    min-height: 56px;
+    background: #0da2e7;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: #fff;
+    position: relative;
+    opacity: 1;
+    svg {
+        margin-left: 8px;
+        transition: transform 0.15s ease-in-out;
+    }
+    transition: background-color 0.15s ease-in-out;
+    &:hover {
+        background-color: rgba(#0da2e7, 0.9); 
+        svg {
+            transform: translateX(4px);
+        }
+    }
+}
+
+@import "home-header";
+@import "home-main";
+@import "home-footer";

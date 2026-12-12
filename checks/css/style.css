@@ -1,0 +1,208 @@
+html,
+body {
+  font-family: "Open Sans", "Segoe UI", "Segoe UI Emoji", sans-serif;
+  color: #1e1b1b;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: -0.5px;
+  font-weight: 500;
+}
+
+.wrapper {
+  min-height: 100%;
+  width: 100%;
+}
+
+.checks {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  overflow-x: auto;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  padding: 0 40px 20px;
+}
+.checks__btn-back {
+  padding: 80px 0 60px 60px;
+  -ms-flex-item-align: start;
+      align-self: start;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 143%;
+  color: #627384;
+  -webkit-transition: all 0.15s ease-in-out;
+  transition: all 0.15s ease-in-out;
+}
+.checks__btn-back:hover {
+  color: rgba(13, 162, 231, 0.9);
+}
+@media (max-width: 1150px) {
+  .checks__btn-back {
+    padding: 80px 0 60px 20px;
+  }
+}
+@media (max-width: 1050px) {
+  .checks__btn-back {
+    padding: 80px 0 60px 0;
+  }
+}
+.checks__inner {
+  margin: 0 auto;
+  min-width: 950px;
+  border: 1px solid #e2e6e9;
+  border-radius: 16px;
+  padding: 40px;
+  -webkit-box-shadow: 0 0 0 0 rgba(0, 0, 0, 0), 0 0 0 0 rgba(0, 0, 0, 0), 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+          box-shadow: 0 0 0 0 rgba(0, 0, 0, 0), 0 0 0 0 rgba(0, 0, 0, 0), 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+.checks__top {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-bottom: 30px;
+}
+.checks__svg-inner {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-right: 12px;
+  border-radius: 12px;
+  width: 44px;
+  height: 44px;
+  background: #d7f7fe;
+}
+.checks__title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 111%;
+  color: #364049;
+  margin-bottom: 10px;
+}
+.checks__description {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  color: #627384;
+}
+.checks__bottom {
+  border: 1px solid #e2e6e9;
+  border-radius: 12px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 30px 0;
+}
+.checks__bottom-text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  text-align: center;
+  color: #627384;
+  margin-bottom: 15px;
+}
+.checks__bottom-link {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  text-align: center;
+  color: #0da2e7;
+  -webkit-transition: all 0.15s ease-in-out;
+  transition: all 0.15s ease-in-out;
+}
+.checks__bottom-link:hover {
+  opacity: 0.8;
+}
+.checks__bottom-header {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1fr 1.1fr 0.9fr;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 0 0 16px 45px;
+  position: relative;
+}
+.checks__bottom-header::after {
+  content: "";
+  left: 50%;
+  bottom: 0;
+  -webkit-transform: translateX(-50%);
+      -ms-transform: translateX(-50%);
+          transform: translateX(-50%);
+  position: absolute;
+  width: 96%;
+  height: 1px;
+  background-color: #e2e6e9;
+}
+.checks__header-title {
+  font-size: 16px;
+  line-height: 150%;
+  color: #627384;
+}
+.checks__row-table {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1fr 1.1fr 0.9fr;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 20px 0 16px 45px;
+  position: relative;
+}
+.checks__row-table:last-child::after {
+  visibility: collapse;
+}
+.checks__row-table::after {
+  content: "";
+  left: 50%;
+  bottom: 0;
+  -webkit-transform: translateX(-50%);
+      -ms-transform: translateX(-50%);
+          transform: translateX(-50%);
+  position: absolute;
+  width: 96%;
+  height: 1px;
+  background-color: #e2e6e9;
+}
+.checks__result-table, .checks__cold-water-cons, .checks__hot-water-cons, .checks__electricity-cons {
+  font-size: 16px;
+  line-height: 150%;
+  color: #364049;
+}
+.checks__cold-water-cost, .checks__hot-water-cost, .checks__electricity-cost {
+  font-size: 16px;
+  line-height: 150%;
+  color: #627384;
+}
